@@ -1,3 +1,11 @@
+---
+tags:
+  - Info
+  - Notes
+  - BTS
+Date: 25/09/2026 18:27
+Source: Lycée Diderot - Paul Léo
+---
 
 Notes :
 Contenu rajoutons L'ia !

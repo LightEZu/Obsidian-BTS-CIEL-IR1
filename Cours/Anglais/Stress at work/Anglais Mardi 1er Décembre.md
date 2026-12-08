@@ -1,3 +1,11 @@
+---
+tags:
+  - Anglais
+  - Cours
+  - BTS
+Date: 01/12/2026 08:12
+Source: Lycée Diderot - Paul Léo
+---
 New Sequence
 # Stress at work
 

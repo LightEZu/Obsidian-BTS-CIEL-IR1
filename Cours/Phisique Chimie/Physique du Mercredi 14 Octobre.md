@@ -1,3 +1,12 @@
+---
+tags:
+  - Physique
+  - Exercice
+  - BTS
+Date: 14/10/2026 09:11
+Source: Lycée Diderot - Paul Léo
+---
+
 $$
 \begin{align}
 & R_{1}\times R_{x} = 2790,7 \times 1820 \\
