@@ -208,4 +208,118 @@ La suite est toujours croissante car $u_{n+1}>u_{n}$
 ## Définition
 On dit qu'une suite $(u_{n})_{n\geq_{0}}$ est arithmétique si il existe un réel $r$ appelé raison tel que $\forall$ $n$ $\in$ $\mathbb N$ $u_{n+1} = u_{n}+r$ 
 
+## Exemple 3.2
+a) Que peut on dire de la suite de l'exemple 3.1 ? 
+Elle est arithmétique de raison $0,6$
+b) Voici les 5 premiers termes d'une suite $(v_{n})_{n\geq_{0}}$.
+$7,1$ $9,1$ $11,1$ $13,1$ $16,1$
+La suite $(v_{n})_{n\geq_{0}}$ est elle arithmétique ? 
+Non elle ne l'est pas.
+c) Soit la suite $(w_{n})_{n\geq_{0}}$ par $w_{n}=n^{2}$ 
+La suite est elle arithmétique ?
+Non elle ne l'est pas.
+## Formule fondamentale
+$$
+\begin{align}
+&\forall n,\text{ } p\text{ dans } \mathbb {N} \\
+&u_{n} = u_{p}+(n-p) r \\ \\
+&r= \frac{u_{n}-u_{p}}{n-p}
+\end{align}
+$$
+Pour toute suite arithmétique.
 
+## Exemple 3.3
+a) La suite $(u_{n})n\geq_{0}$ est arithmétique de raison $-5$. On sait de plus que $u_{1940}=52$ 
+Déterminer $u_{2016}$ et $u_{1664}$ 
+
+$$
+\begin{align}
+&u_{2016}=u_{1940}+(n-p)r \\
+&u_{2016} = 52+(1940-2016)(-5) \\
+&u_{2016} = 52+76(-5) \\
+&u_{2016} = 52+(-380) \\
+&u_{2016} = -328
+\end{align}
+$$
+
+$$
+\begin{align}
+&u_{1664} = u_{1940} + (n+p)r \\
+&u_{1664} = 52 + (1664-1940) (-5) \\
+&u_{1664} = 52+(-276)(-5) \\
+&u_{1664} = 52 + 1380 \\
+&u_{1664} = 1432
+\end{align}
+$$
+
+
+b) La suite $(v_{n})_{n\geq_{0}}$ est arithmétique. On sait que $u_{1515}=35,5$ et que $u_{1000} = -16$ 
+Déterminer la raison.
+$$
+\begin{align}
+&r = \frac{u_{n}-u_{p}}{n-p} \\
+&r= \frac{35.5+16}{1515-1000} \\
+&r= \frac{51,5}{515} \\
+&r= 0.1
+\end{align}
+$$
+#### Finir a la maison
+
+## Exemple 3.4
+
+La suite $(u_{n})_{n\geq_{0}}$ est arithmétique de raison 2 et de premier terme 1
+	a)Exprimer $u_{n}$ en fonction de $n$ 
+	b) Représenter la suite $(u_{n})n\geq_{0}$ 
+
+$$
+\begin{align} \\
+&\text{Réponse a)} \\
+&u_n = u_0 + (n - 0)\,r = 1 + 2n \\
+&\boxed{u_n = 2n + 1}
+\end{align}
+$$
+## Exemple 3.5
+La suite $(v_{n})_{n\geq_{0}}$ est arithmétique de raison $-2$ et de $30^{ème}$ terme $-250$
+Exprimer $v_{n}$ en fonction de $n$ 
+
+$$\begin{align}
+v_n &= v_{29} + (n - 29)\,r \\
+&= -250 + (n - 29)\times(-2) \\
+&= -250 - 2n + 58 \\
+&= -2n - 192
+\end{align}
+$$
+### Remarque
+Dans une suite arithmétique le terme est une fonction affine du rang.
+$$
+\begin{align}
+&u_{n} = u_{0} +(n-0) \times r \\
+&u_{n} = u_{0} + n\times r \\
+&u_{n} = r\times n+u_{0} \\
+\end{align}
+$$
+
+## Exemple 3.6
+La suite $(w_{n})_{n\geq_{0}}$ est arithmétique de raison $0$ et de premier terme $2017$
+Exprimer $w_{n}$ en fonction de $n$ 
+$$
+\begin{align}
+&w_n = w_0 + (n - 0)\,r = 2017 + n \times 0 \\
+&\boxed{w_n = 2017}
+\end{align}
+$$
+## Exemple 3.10
+a) Calculer 1+2+3+4+...+99+100
+b) Calculer 1+2+3+4+...+999+1000
+c) Calculer 1+2+3+4+...+2024+2025
+### Propriétés
+$$
+1+2+\dots+n = \frac{n\times (n+1)}{2}
+$$
+## Exemple 3.11
+### Propriétés
+Considérons une suite arithmétique $(u_{n})_{n\geq_{0}}$ 
+
+$$
+u_{p}+u_{p+1}+\dots+u_{n} = (n - p + 1)\frac{u_{p}+u_{n}}{2}
+$$
