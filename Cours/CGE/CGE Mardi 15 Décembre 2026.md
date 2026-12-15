@@ -19,3 +19,4 @@ Les titres des romans/journaux/essais se soulignent (c'est ce qui est en italiqu
 Le titres des articles/poèmes se mettent entre guillemets (C'est déja entre guillemets dans le dossier)
 ## A ne pas faire 
 1 Paragraphe par document.
+
