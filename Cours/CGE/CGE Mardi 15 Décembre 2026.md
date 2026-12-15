@@ -1,3 +1,11 @@
+---
+tags:
+  - CGE
+  - Méthdologie
+  - BTS
+Date: 15/12/2026 09:10
+Source: Lycée Diderot - Paul Léo
+---
 # Correction et conseil de méthode
 ## A faire
 Alinéa au début de chaque paragraphe. Exemple de constructions en 2 idées, chaque idées = 1 paragraphe. L'intro doit reprendre le texte de la question.
