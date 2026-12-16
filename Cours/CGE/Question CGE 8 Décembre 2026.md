@@ -1,3 +1,11 @@
+---
+tags:
+  - CGE
+  - Exercice
+  - BTS
+Date: 29/09/2026 10:34
+Source: Lycée Diderot - Paul Léo
+---
 
 1) Dans ces 2 documents, les monuments visés sont la bastille (Doc 1) et l'arc de triomphe (Doc 4), selon moi ces monuments ont été choisi car ils représentent la république et la politique actuelle au moment des faits, le fait de viser ces monuments peut s'apparenter a viser les dirigeants politiques. 
 2) Ce discours assimile Paris a la France entière en les ralliant au fait que le peuple parisien est Français et par ce fait le texte dit que c'est grâce au parisiens et au soutient du peuple français que Paris est libre.

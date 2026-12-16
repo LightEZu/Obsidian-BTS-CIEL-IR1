@@ -1,3 +1,12 @@
+---
+tags:
+  - Info
+  - Cours
+  - BTS
+Date: 28/09/2026 08:23
+Source: Lycée Diderot - Paul Léo
+---
+
 $$
 \begin{array}{|cccccccc|r|}
 \hline

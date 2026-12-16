@@ -1,3 +1,11 @@
+---
+tags:
+  - Anglais
+  - Notes
+  - BTS
+Date: 25/11/2026 10:11
+Source: Lycée Diderot - Paul Léo
+---
 man and woman take different paths in the same jobs
 Difference de salaires %
 Les deux personnages ont un enfants (c'est a ce moment que leurs path takes differents way)
